@@ -9,9 +9,9 @@ runs them. Flows are also meant to become linked data.
 
 | Repository | Content |
 |---|---|
-| [spec](https://github.com/flow-ld/spec) | The specification and its conformance suite |
-| [shell](https://github.com/flow-ld/shell) | Engine in POSIX `sh` and jq |
-| [jq](https://github.com/flow-ld/jq) | jq tools for flows: constructors, validation, optimizations |
+| [flow-ld-spec](https://github.com/flow-ld/flow-ld-spec) | The specification and its conformance suite |
+| [flow-ld-shell](https://github.com/flow-ld/flow-ld-shell) | Engine in POSIX `sh` and jq |
+| [flow-ld-jq](https://github.com/flow-ld/flow-ld-jq) | jq library for filters and for writing flows in jq (`import "flow-ld/flow-ld-jq"`) |
 
 Flow-LD is at 0.x versions: until 1.0, any version may change the language
 incompatibly.
